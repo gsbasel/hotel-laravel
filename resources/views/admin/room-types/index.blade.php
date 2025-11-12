@@ -1,3 +1,4 @@
+@use('Illuminate\Support\Str')
 @extends('adminlte::page')
 
 @section('title', 'Manajemen Tipe Kamar')
